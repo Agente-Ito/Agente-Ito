@@ -8,4 +8,3 @@ Automatizado por:
 
 Más sobre mí:
 - Perfil: https://github.com/Agente-Ito
-- Contacto: Telegram @Agent_Ito_Bot
